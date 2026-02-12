@@ -29,7 +29,7 @@ public class Alkuainetesti
             for (int i = 0; i < 5; i++)
             {
                 //answer from the user
-                string? answer = Console.ReadLine();
+                string answer = Console.ReadLine()?.Trim() ?? string.Empty;
 
                 //if empty, continue
                 if (string.IsNullOrWhiteSpace(answer))
